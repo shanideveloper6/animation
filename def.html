@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hero Section Practice</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body{
+      font-family: 'Times New Roman', Times, serif;
+      width: 100%;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10vh;
+      background: linear-gradient(to left, rgba(30, 29, 29, 0.72), rgba(50, 50, 50, 0.720)),
+      url(https://img.freepik.com/premium-vector/programming-code-icon-made-with-binary-code-coding-hacker-matrix-background-with-digits-1-0_127544-1141.jpg?w=2000)      ;
+      background-size: cover;
+      background-position: center;
+    }
+    .hero{
+        width: 100%;
+        height: 50vh;
+        display: flex;
+        flex-direction: column;
+        color: white;
+        font-weight: bolder;
+        font-family: 'Times New Roman', Times, serif;
+        justify-content: center;
+        align-items: center;
+    }
+    h1{
+        font-size: 100px;
+        margin: 10px;
+        text-shadow: 0 0 10px rgb(0, 0, 0)  ;
+    }
+    h2{
+        font-size: 50px;
+        margin-bottom: 30px;
+        text-shadow: 0 0 10px black;
+    }
+    button{
+        border: none;
+        border-radius: 10px;
+        transition: all 0.5s ease;
+        margin: 20px;
+        font-size: 20px;
+        font-weight: bolder;
+        font-family: 'Times New Roman', Times, serif;
+        padding: 10px 25px;
+        min-width: 120px;
+        height: auto;
+    }
+    button:hover{
+        background-color: black;
+        color: white;
+        transform: scale(1.1);
+    }
+    a{
+        text-decoration: none;
+        color: black;
+    }
+    button:hover a{
+        color: white;
+    }
+    @media (max-width:768px) {
+       .hero> h1{
+           font-size: 50px; 
+        }
+        .hero > h2{
+            font-size: 20px;
+        }
+         body{
+            width: 100%;
+            height: 100vh;
+        } 
+        .hero{
+            margin-left: 30px;
+            width: 80%;
+        }
+        .btn{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+    </style>
+    </head>
+    <body>
+        
+        <div class="hero">
+            <h1 class="animate__animated animate__fadeInDown">Animate.css</h1>
+            <h2 class="animate__animated animate__fadeInUp">AOS Animation css</h2>
+            <div class="btn">
+            <button class="btn1" data-aos="fade-right" ><a href="index.html">Project Page</a></button>
+            <button class="btn1" data-aos="fade-left" >Read More</button>
+                </div>
+        </div>
+    
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000
+    });
+  </script>
+</body>
+</html>
